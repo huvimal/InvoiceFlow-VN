@@ -1,5 +1,8 @@
 name: InvoiceFlow checks
-on: [push, pull_request]
+on:
+  push:
+    branches: [main, master]
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -9,13 +12,17 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
-      - run: python -m pip install -r requirements.txt
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-vie
+      - run: python -m pip install -r requirements-dev.txt
+      - run: ruff check --select F,B .
       - run: python -X utf8 -m unittest discover -s tests -v
         env:
           GROQ_API_KEY: ''
           STREAMLIT_BROWSER_GATHER_USAGE_STATS: 'false'
       - run: python benchmark.py validate
+      - name: OCR accuracy floor on development invoices
+        run: python ocr_benchmark.py --check
       - name: Exercise benchmark failure accounting without an API
         run: |
           python -c "import subprocess; p = subprocess.run(['python', 'benchmark.py', 'run', '--mode', 'replay', '--split', 'all', '--output', 'reports/ci-replay.json']); assert p.returncode == 1"
@@ -23,3 +30,13 @@ jobs:
         with:
           name: invoiceflow-offline-reports
           path: reports/
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t invoiceflow .
+      - name: Read a freight statement in the container
+        run: |
+          docker run -d --name invoiceflow -p 8504:8504 invoiceflow
+          for i in $(seq 30); do curl -fs http://127.0.0.1:8504/health && break || sleep 2; done
+          curl -fs -F file=@data/freight/images/statement-03.png http://127.0.0.1:8504/extract | tee /dev/stderr | grep -q '"needs_review":false'

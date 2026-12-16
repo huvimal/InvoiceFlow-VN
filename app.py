@@ -9,7 +9,9 @@ import streamlit as st
 from pydantic import ValidationError
 
 from invoice import Invoice, issues
+from ocr import OCR_VERSION, extract_ocr
 from review import ReviewQueue
+from suggest import suggest
 from vision import MODEL, extract, read_image
 
 ROOT = Path(__file__).resolve().parent
@@ -22,7 +24,7 @@ queue = st.session_state["review_queue_v2"]
 key = st.sidebar.text_input("Groq API key", type="password", value=os.environ.get("GROQ_API_KEY", ""))
 model = st.sidebar.text_input("Model hỗ trợ ảnh", value=os.environ.get("INVOICE_VISION_MODEL", MODEL))
 reviewer = st.sidebar.text_input("Tên người duyệt", value="Huni")
-st.sidebar.caption("Đọc ảnh gửi ảnh tới Groq và dùng hạn mức tài khoản. Bản nháp chỉ lưu trong phiên; tải gói đã duyệt để giữ kết quả.")
+st.sidebar.caption("Không cần key để đọc ảnh ngoại tuyến. Nút Groq gửi ảnh tới Groq và dùng hạn mức tài khoản. Bản nháp chỉ lưu trong phiên; tải gói đã duyệt để giữ kết quả.")
 uploads = st.file_uploader("Thêm ảnh JPG/PNG — tối đa 20 ảnh, mỗi ảnh 5 MB", type=["jpg", "jpeg", "png"], accept_multiple_files=True)
 for upload in uploads or []:
     try:
@@ -30,12 +32,18 @@ for upload in uploads or []:
     except ValueError as error:
         st.error(f"{upload.name}: {error}")
 
+FIELD_NAMES = {"quantity": "Số lượng", "unit_price": "Đơn giá", "amount": "Thành tiền", "subtotal": "Tạm tính",
+               "tax": "Thuế", "total": "Tổng thanh toán"}
 samples = {"Mẫu ban đầu — HD-0006": (ROOT/"data/sample.png", ROOT/"data/reference.json")}
 manifest_path = ROOT/"data/benchmark/manifest.json"
 if manifest_path.exists():
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     for case in manifest["cases"]:
         samples[f"{case['id']} · {case['layout']} · {case['condition']}"] = (ROOT/"data/benchmark"/case["image"], ROOT/"data/benchmark"/case["reference"])
+freight_path = ROOT/"data/freight/cases.json"
+if freight_path.exists():
+    for case in json.loads(freight_path.read_text(encoding="utf-8"))["cases"]:
+        samples[f"Vận tải · {case['id']} · {case['condition']}"] = (ROOT/"data/freight"/case["image"], None)
 chosen_sample = st.sidebar.selectbox("Mẫu hóa đơn giả lập", list(samples))
 if st.sidebar.button("Thêm mẫu vào hàng đợi"):
     try:
@@ -65,11 +73,18 @@ with left:
     st.caption("Các phép tính khớp chưa bảo đảm AI đọc đúng. Đối chiếu cả tên, ngày, mã và từng dòng hàng.")
 with right:
     st.subheader("Trích xuất và chỉnh sửa")
-    demo_col, ai_col = st.columns(2)
-    reference_path = next((reference for source, reference in samples.values() if source.exists() and hashlib.sha256(source.read_bytes()).hexdigest() == did), None)
+    ocr_col, ai_col, demo_col = st.columns(3)
+    reference_path = next((reference for source, reference in samples.values() if reference and source.exists() and hashlib.sha256(source.read_bytes()).hexdigest() == did), None)
     if reference_path and demo_col.button("Nạp đáp án mẫu", key=f"demo-{did}"):
         prepared = Invoice.model_validate_json(reference_path.read_text(encoding="utf-8"))
         queue.save_draft(did, prepared.model_dump(mode="json"), "demo_reference")
+        st.rerun()
+    if ocr_col.button("Đọc ảnh ngoại tuyến", type="primary", key=f"ocr-{did}"):
+        try:
+            with st.spinner("Đang đọc ảnh bằng OCR trên máy..."):
+                queue.set_extraction(did, extract_ocr(image), "tesseract", "ocr", OCR_VERSION)
+        except RuntimeError as error:
+            queue.record_failure(did, str(error))
         st.rerun()
     if ai_col.button("Đọc ảnh bằng Groq", disabled=not key.strip() or not model.strip(), key=f"extract-{did}"):
         try:
@@ -86,6 +101,8 @@ with right:
         st.info("Đang dùng đáp án chuẩn bị sẵn để thử giao diện. Đây chưa phải kết quả AI đọc ảnh.")
     elif doc.origin == "groq":
         st.caption("Nguồn: Groq · "+doc.extractions[-1]["model"])
+    elif doc.origin == "ocr":
+        st.caption("Nguồn: OCR trên máy. Ảnh không được gửi đi đâu.")
     else:
         st.caption("Nguồn: nhập tay")
     draft, revision = doc.draft, doc.revision
@@ -125,6 +142,10 @@ st.caption(f"Bản đã lưu: {result.invoice_no or 'chưa có số'} · Tổng 
 errors = issues(result)
 for message in errors:
     st.warning(message)
+for hint in suggest(result):
+    where = FIELD_NAMES[hint["field"]]+(f", dòng {hint['line']+1}" if hint["line"] is not None else "")
+    st.info(f"Kiểm tra trên ảnh: **{where}** có thể là **{hint['suggested']:,}** thay vì {hint['current']:,}. "
+            "Đây là gợi ý từ phép tính, chưa được áp dụng.", icon="🔎")
 if not errors:
     st.success("Các trường bắt buộc và phép tính hợp lệ. Hãy kiểm tra lại với ảnh nguồn.")
     acknowledged = st.checkbox("Tôi đã đối chiếu bản đã lưu với ảnh nguồn", key=f"ack-{did}-{doc.revision}-{doc.draft_hash}")

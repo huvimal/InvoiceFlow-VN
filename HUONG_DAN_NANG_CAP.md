@@ -6,12 +6,12 @@ pilot cũ được giữ lại. Chưa tự commit hoặc đẩy thay đổi lên
 ## 1. Kiểm tra bản nâng cấp
 
 ```powershell
-cd "C:\Users\LOQ\Documents\Codex\2026-11-06\cj\outputs\InvoiceFlow-VN"
+cd InvoiceFlow-VN
 .\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
 .\.venv\Scripts\python.exe benchmark.py validate
 ```
 
-Kỳ vọng: `Ran 40 tests`, `OK`, rồi `Valid dataset: 20 cases; synthetic=True`.
+Kỳ vọng: `Ran 52 tests`, `OK`, rồi `Valid dataset: 20 cases; synthetic=True`.
 Không cần thư viện mới ngoài requirements.txt hiện có. Nếu tạo môi trường mới:
 
 ```powershell
