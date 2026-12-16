@@ -153,7 +153,7 @@ def run(root, mode, split, model, output, *, limit=None, max_requests=5, resume=
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if mode == "live" and not key:
         raise ValueError("Set GROQ_API_KEY in this terminal before live extraction.")
-    calls, rows = 0, []
+    calls = 0
     def checkpoint():
         current = [saved[c["id"]] for c in selected if c["id"] in saved]
         report = {"config": config, "synthetic": manifest.get("synthetic", False),

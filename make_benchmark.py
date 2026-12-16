@@ -93,12 +93,12 @@ def render(record, layout, font_path):
         else:
             columns, labels = [45, 580, 730, 940], ["Mặt hàng", "SL", "Đơn giá", "Thành tiền"]
         draw.rectangle((margin-10, y-10, width-margin+10, y+48), fill="#e9eff3")
-        for x, label in zip(columns, labels):
+        for x, label in zip(columns, labels, strict=True):
             text(x, y, label, 25)
         y += 75
         for line in record.lines:
             values = [line.description or "", money(line.amount), str(line.quantity), money(line.unit_price)] if layout == "landscape" else [line.description or "", str(line.quantity), money(line.unit_price), money(line.amount)]
-            for i, (x, value) in enumerate(zip(columns, values)):
+            for i, (x, value) in enumerate(zip(columns, values, strict=True)):
                 text(x, y, value, 24, max_width=(columns[1]-columns[0]-25) if i == 0 else None)
             rule(y+46)
             y += 65

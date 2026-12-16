@@ -1,0 +1,1067 @@
+{
+ "synthetic": true,
+ "cases": [
+  {
+   "id": "statement-01",
+   "family": "statement",
+   "condition": "tilted",
+   "image": "images/statement-01.png",
+   "image_sha256": "4ed7cf585e67d7a5fe90bde8f1faeca43b10eacbfde8a12c2b80be2b02e18995",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0001",
+    "invoice_date": "2026-09-25",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, container 40ft",
+      "quantity": 5,
+      "unit_price": 1650000,
+      "amount": 8250000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 6,
+      "unit_price": 7250000,
+      "amount": 43500000
+     }
+    ],
+    "subtotal": 51750000,
+    "tax": 4140000,
+    "total": 55890000
+   }
+  },
+  {
+   "id": "statement-02",
+   "family": "statement",
+   "condition": "blurred",
+   "image": "images/statement-02.png",
+   "image_sha256": "bfe92a1fb64918846f80eca39655e50129f3b464a4010fe3206ce11f64885737",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0002",
+    "invoice_date": "2026-10-27",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 3,
+      "unit_price": 1800000,
+      "amount": 5400000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 1,
+      "unit_price": 4400000,
+      "amount": 4400000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, container 40ft",
+      "quantity": 5,
+      "unit_price": 3000000,
+      "amount": 15000000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, container 40ft",
+      "quantity": 8,
+      "unit_price": 7350000,
+      "amount": 58800000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 3,
+      "unit_price": 3450000,
+      "amount": 10350000
+     }
+    ],
+    "subtotal": 93950000,
+    "tax": 7516000,
+    "total": 101466000
+   }
+  },
+  {
+   "id": "statement-03",
+   "family": "statement",
+   "condition": "clean",
+   "image": "images/statement-03.png",
+   "image_sha256": "98e7f45963fd1762ccd781651292056063adda78b24fe508276a0985ac430450",
+   "reference": {
+    "seller": "Logistics Nam Việt",
+    "invoice_no": "VT26-0003",
+    "invoice_date": "2026-11-22",
+    "lines": [
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 2,
+      "unit_price": 8350000,
+      "amount": 16700000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 9,
+      "unit_price": 1400000,
+      "amount": 12600000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 12,
+      "unit_price": 3800000,
+      "amount": 45600000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 8,
+      "unit_price": 1300000,
+      "amount": 10400000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 3,
+      "unit_price": 3000000,
+      "amount": 9000000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 8 tấn",
+      "quantity": 7,
+      "unit_price": 7750000,
+      "amount": 54250000
+     }
+    ],
+    "subtotal": 148550000,
+    "tax": 11884000,
+    "total": 160434000
+   }
+  },
+  {
+   "id": "statement-04",
+   "family": "statement",
+   "condition": "tilted",
+   "image": "images/statement-04.png",
+   "image_sha256": "efb624855315e6dda61d9111b193dc0b37483cc6b2458a8d4c177e619607a799",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0004",
+    "invoice_date": "2026-09-04",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 11,
+      "unit_price": 6050000,
+      "amount": 66550000
+     },
+     {
+      "description": "Long An - Tây Ninh, container 40ft",
+      "quantity": 8,
+      "unit_price": 4350000,
+      "amount": 34800000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 4,
+      "unit_price": 5100000,
+      "amount": 20400000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 11,
+      "unit_price": 6800000,
+      "amount": 74800000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 3,
+      "unit_price": 5500000,
+      "amount": 16500000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 5,
+      "unit_price": 5650000,
+      "amount": 28250000
+     }
+    ],
+    "subtotal": 241300000,
+    "tax": 19304000,
+    "total": 260604000
+   }
+  },
+  {
+   "id": "statement-05",
+   "family": "statement",
+   "condition": "blurred",
+   "image": "images/statement-05.png",
+   "image_sha256": "9326bce6aa2c964f1f7755323152adbf9fabe3580132ca17b5add7d85c6996d6",
+   "reference": {
+    "seller": "Logistics Nam Việt",
+    "invoice_no": "VT26-0005",
+    "invoice_date": "2026-10-21",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 8 tấn",
+      "quantity": 2,
+      "unit_price": 6850000,
+      "amount": 13700000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 2,
+      "unit_price": 3800000,
+      "amount": 7600000
+     },
+     {
+      "description": "Long An - Tây Ninh, container 40ft",
+      "quantity": 5,
+      "unit_price": 7750000,
+      "amount": 38750000
+     }
+    ],
+    "subtotal": 60050000,
+    "tax": 4804000,
+    "total": 64854000
+   }
+  },
+  {
+   "id": "statement-06",
+   "family": "statement",
+   "condition": "clean",
+   "image": "images/statement-06.png",
+   "image_sha256": "3fcb413d6475749156d03b3bd8b55280e71e1ba0f23c9821f739a0217cf25533",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0006",
+    "invoice_date": "2026-10-28",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 4,
+      "unit_price": 4550000,
+      "amount": 18200000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 7,
+      "unit_price": 7450000,
+      "amount": 52150000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 3,
+      "unit_price": 2700000,
+      "amount": 8100000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 6,
+      "unit_price": 3800000,
+      "amount": 22800000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 7,
+      "unit_price": 2400000,
+      "amount": 16800000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 9,
+      "unit_price": 7550000,
+      "amount": 67950000
+     }
+    ],
+    "subtotal": 186000000,
+    "tax": 14880000,
+    "total": 200880000
+   }
+  },
+  {
+   "id": "statement-07",
+   "family": "statement",
+   "condition": "tilted",
+   "image": "images/statement-07.png",
+   "image_sha256": "55b4db0ea3c34d534ae1ff30219ba5d512413057a6c79c4f8b74baf90953775d",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0007",
+    "invoice_date": "2026-10-11",
+    "lines": [
+     {
+      "description": "Long An - Tây Ninh, xe 15 tấn",
+      "quantity": 2,
+      "unit_price": 1350000,
+      "amount": 2700000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 5,
+      "unit_price": 1400000,
+      "amount": 7000000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 11,
+      "unit_price": 3650000,
+      "amount": 40150000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 1,
+      "unit_price": 6400000,
+      "amount": 6400000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 1,
+      "unit_price": 6450000,
+      "amount": 6450000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 5,
+      "unit_price": 7750000,
+      "amount": 38750000
+     }
+    ],
+    "subtotal": 101450000,
+    "tax": 8116000,
+    "total": 109566000
+   }
+  },
+  {
+   "id": "statement-08",
+   "family": "statement",
+   "condition": "blurred",
+   "image": "images/statement-08.png",
+   "image_sha256": "1fa023a5f0545ccbee8e37b7508f8dd1806d3b4e4529afe475c8ee97fc08ab2c",
+   "reference": {
+    "seller": "Vận tải Phương Đông",
+    "invoice_no": "VT26-0008",
+    "invoice_date": "2026-11-05",
+    "lines": [
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 4,
+      "unit_price": 1800000,
+      "amount": 7200000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 5,
+      "unit_price": 3150000,
+      "amount": 15750000
+     }
+    ],
+    "subtotal": 22950000,
+    "tax": 1836000,
+    "total": 24786000
+   }
+  },
+  {
+   "id": "statement-09",
+   "family": "statement",
+   "condition": "clean",
+   "image": "images/statement-09.png",
+   "image_sha256": "5a860bf76ecf1e80786c8d1c8b26f817c8f6b637521a86e8bbbe235bd4ad5f05",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0009",
+    "invoice_date": "2026-09-14",
+    "lines": [
+     {
+      "description": "Long An - Tây Ninh, xe 15 tấn",
+      "quantity": 3,
+      "unit_price": 8150000,
+      "amount": 24450000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 8 tấn",
+      "quantity": 5,
+      "unit_price": 1400000,
+      "amount": 7000000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 7,
+      "unit_price": 1200000,
+      "amount": 8400000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe 8 tấn",
+      "quantity": 6,
+      "unit_price": 5450000,
+      "amount": 32700000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 3,
+      "unit_price": 6250000,
+      "amount": 18750000
+     }
+    ],
+    "subtotal": 91300000,
+    "tax": 7304000,
+    "total": 98604000
+   }
+  },
+  {
+   "id": "statement-10",
+   "family": "statement",
+   "condition": "tilted",
+   "image": "images/statement-10.png",
+   "image_sha256": "69c80ebff39e216cb27191f2381a57c4b3cc97d29e57383a7c8e9b9a773778fc",
+   "reference": {
+    "seller": "Logistics Nam Việt",
+    "invoice_no": "VT26-0010",
+    "invoice_date": "2026-09-16",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 7,
+      "unit_price": 2450000,
+      "amount": 17150000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 1,
+      "unit_price": 3200000,
+      "amount": 3200000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 10,
+      "unit_price": 6250000,
+      "amount": 62500000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 2,
+      "unit_price": 6800000,
+      "amount": 13600000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 3,
+      "unit_price": 1900000,
+      "amount": 5700000
+     }
+    ],
+    "subtotal": 102150000,
+    "tax": 8172000,
+    "total": 110322000
+   }
+  },
+  {
+   "id": "statement-11",
+   "family": "statement",
+   "condition": "blurred",
+   "image": "images/statement-11.png",
+   "image_sha256": "e658101d6bd3354700a768f067ff92919520885b164df5a5609afe9c7585fb9d",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0011",
+    "invoice_date": "2026-09-21",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 8 tấn",
+      "quantity": 6,
+      "unit_price": 4750000,
+      "amount": 28500000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe lạnh",
+      "quantity": 6,
+      "unit_price": 8350000,
+      "amount": 50100000
+     },
+     {
+      "description": "Long An - Tây Ninh, container 40ft",
+      "quantity": 7,
+      "unit_price": 5800000,
+      "amount": 40600000
+     }
+    ],
+    "subtotal": 119200000,
+    "tax": 9536000,
+    "total": 128736000
+   }
+  },
+  {
+   "id": "statement-12",
+   "family": "statement",
+   "condition": "clean",
+   "image": "images/statement-12.png",
+   "image_sha256": "ffb69b33e0b53c5480bb6dc27ad983b1743f201356b39bf0ceec4916274d51fe",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0012",
+    "invoice_date": "2026-12-10",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, container 40ft",
+      "quantity": 11,
+      "unit_price": 3400000,
+      "amount": 37400000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 15 tấn",
+      "quantity": 12,
+      "unit_price": 8750000,
+      "amount": 105000000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 4,
+      "unit_price": 1550000,
+      "amount": 6200000
+     }
+    ],
+    "subtotal": 148600000,
+    "tax": 11888000,
+    "total": 160488000
+   }
+  },
+  {
+   "id": "service-01",
+   "family": "service",
+   "condition": "tilted",
+   "image": "images/service-01.png",
+   "image_sha256": "fec920be161edc84d033b62ce00443a0a59a4b3a07549b9d072ac703652a29ae",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0001",
+    "invoice_date": "2026-12-06",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 6,
+      "unit_price": 7600000,
+      "amount": 45600000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 4,
+      "unit_price": 8850000,
+      "amount": 35400000
+     }
+    ],
+    "subtotal": 81000000,
+    "tax": 6480000,
+    "total": 87480000
+   }
+  },
+  {
+   "id": "service-02",
+   "family": "service",
+   "condition": "blurred",
+   "image": "images/service-02.png",
+   "image_sha256": "c86634e617f23fc3398e882749dc616c4811655483718e52b169a2b254e2f539",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0002",
+    "invoice_date": "2026-10-03",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 1,
+      "unit_price": 9050000,
+      "amount": 9050000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe 8 tấn",
+      "quantity": 5,
+      "unit_price": 2450000,
+      "amount": 12250000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 11,
+      "unit_price": 7450000,
+      "amount": 81950000
+     }
+    ],
+    "subtotal": 103250000,
+    "tax": 8260000,
+    "total": 111510000
+   }
+  },
+  {
+   "id": "service-03",
+   "family": "service",
+   "condition": "clean",
+   "image": "images/service-03.png",
+   "image_sha256": "5dc40955f4e2b776878bd1d41f2fad11dfb164f7a0fec418a2aeb033157d286b",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0003",
+    "invoice_date": "2026-09-12",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 6,
+      "unit_price": 6000000,
+      "amount": 36000000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, container 40ft",
+      "quantity": 12,
+      "unit_price": 5550000,
+      "amount": 66600000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 5,
+      "unit_price": 7050000,
+      "amount": 35250000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 1,
+      "unit_price": 5900000,
+      "amount": 5900000
+     }
+    ],
+    "subtotal": 143750000,
+    "tax": 11500000,
+    "total": 155250000
+   }
+  },
+  {
+   "id": "service-04",
+   "family": "service",
+   "condition": "tilted",
+   "image": "images/service-04.png",
+   "image_sha256": "715668762d65a45e7209009773b6e0cd3669c426fda4b04c12beabc2e8b8a3fe",
+   "reference": {
+    "seller": "Vận tải Phương Đông",
+    "invoice_no": "VT26-0004",
+    "invoice_date": "2026-12-01",
+    "lines": [
+     {
+      "description": "Long An - Tây Ninh, xe 8 tấn",
+      "quantity": 10,
+      "unit_price": 8250000,
+      "amount": 82500000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 7,
+      "unit_price": 7650000,
+      "amount": 53550000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 7,
+      "unit_price": 7900000,
+      "amount": 55300000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 8 tấn",
+      "quantity": 10,
+      "unit_price": 7300000,
+      "amount": 73000000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 8 tấn",
+      "quantity": 10,
+      "unit_price": 4050000,
+      "amount": 40500000
+     }
+    ],
+    "subtotal": 304850000,
+    "tax": 24388000,
+    "total": 329238000
+   }
+  },
+  {
+   "id": "service-05",
+   "family": "service",
+   "condition": "blurred",
+   "image": "images/service-05.png",
+   "image_sha256": "e0ccb9d2a5cc538f8880ac4df91cd94ee0f3f55aa6267861955fb6cc2f79c025",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0005",
+    "invoice_date": "2026-11-06",
+    "lines": [
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 8 tấn",
+      "quantity": 3,
+      "unit_price": 7350000,
+      "amount": 22050000
+     },
+     {
+      "description": "Long An - Tây Ninh, container 40ft",
+      "quantity": 11,
+      "unit_price": 7000000,
+      "amount": 77000000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 9,
+      "unit_price": 6300000,
+      "amount": 56700000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 7,
+      "unit_price": 6700000,
+      "amount": 46900000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 5,
+      "unit_price": 1300000,
+      "amount": 6500000
+     }
+    ],
+    "subtotal": 209150000,
+    "tax": 16732000,
+    "total": 225882000
+   }
+  },
+  {
+   "id": "service-06",
+   "family": "service",
+   "condition": "clean",
+   "image": "images/service-06.png",
+   "image_sha256": "c5a3c4225b4cddf2c37cb2a80de91e71fd811797800d030420c0af49ecd5c030",
+   "reference": {
+    "seller": "Vận tải Phương Đông",
+    "invoice_no": "VT26-0006",
+    "invoice_date": "2026-11-23",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 6,
+      "unit_price": 3750000,
+      "amount": 22500000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe lạnh",
+      "quantity": 8,
+      "unit_price": 7700000,
+      "amount": 61600000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, container 40ft",
+      "quantity": 9,
+      "unit_price": 1600000,
+      "amount": 14400000
+     },
+     {
+      "description": "Long An - Tây Ninh, container 40ft",
+      "quantity": 8,
+      "unit_price": 2450000,
+      "amount": 19600000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe lạnh",
+      "quantity": 8,
+      "unit_price": 3500000,
+      "amount": 28000000
+     }
+    ],
+    "subtotal": 146100000,
+    "tax": 11688000,
+    "total": 157788000
+   }
+  },
+  {
+   "id": "service-07",
+   "family": "service",
+   "condition": "tilted",
+   "image": "images/service-07.png",
+   "image_sha256": "9cd62cf845859a41fb40dab6a925bc2e85ec4c30f8956242175432781db5fbee",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0007",
+    "invoice_date": "2026-09-16",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 8,
+      "unit_price": 5900000,
+      "amount": 47200000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 12,
+      "unit_price": 6450000,
+      "amount": 77400000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 1,
+      "unit_price": 2350000,
+      "amount": 2350000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 10,
+      "unit_price": 8150000,
+      "amount": 81500000
+     }
+    ],
+    "subtotal": 208450000,
+    "tax": 16676000,
+    "total": 225126000
+   }
+  },
+  {
+   "id": "service-08",
+   "family": "service",
+   "condition": "blurred",
+   "image": "images/service-08.png",
+   "image_sha256": "6f8c1a40e1dd47517b7a8de95776ace2ccc98f3cb07259fb5026885f80c65550",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0008",
+    "invoice_date": "2026-09-20",
+    "lines": [
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 5,
+      "unit_price": 9300000,
+      "amount": 46500000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 1,
+      "unit_price": 5200000,
+      "amount": 5200000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 12,
+      "unit_price": 2900000,
+      "amount": 34800000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 8,
+      "unit_price": 8700000,
+      "amount": 69600000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 15 tấn",
+      "quantity": 2,
+      "unit_price": 6500000,
+      "amount": 13000000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 10,
+      "unit_price": 5100000,
+      "amount": 51000000
+     }
+    ],
+    "subtotal": 220100000,
+    "tax": 17608000,
+    "total": 237708000
+   }
+  },
+  {
+   "id": "service-09",
+   "family": "service",
+   "condition": "clean",
+   "image": "images/service-09.png",
+   "image_sha256": "75ba12c43c7e1e9a260a33722445a742554a13216a1c3b3b712c0a2101350b4c",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0009",
+    "invoice_date": "2026-11-15",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 4,
+      "unit_price": 6000000,
+      "amount": 24000000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, container 40ft",
+      "quantity": 7,
+      "unit_price": 2100000,
+      "amount": 14700000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 11,
+      "unit_price": 5700000,
+      "amount": 62700000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, container 40ft",
+      "quantity": 9,
+      "unit_price": 7250000,
+      "amount": 65250000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 8,
+      "unit_price": 5350000,
+      "amount": 42800000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 8,
+      "unit_price": 8500000,
+      "amount": 68000000
+     }
+    ],
+    "subtotal": 277450000,
+    "tax": 22196000,
+    "total": 299646000
+   }
+  },
+  {
+   "id": "service-10",
+   "family": "service",
+   "condition": "tilted",
+   "image": "images/service-10.png",
+   "image_sha256": "12f26a057ec76ce1e4bdf4f4f7e2905a0a5b5252ac452b12ff839bbcd29811a0",
+   "reference": {
+    "seller": "Công ty Vận tải Hải Long",
+    "invoice_no": "VT26-0010",
+    "invoice_date": "2026-09-21",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, container 40ft",
+      "quantity": 4,
+      "unit_price": 6750000,
+      "amount": 27000000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 8 tấn",
+      "quantity": 8,
+      "unit_price": 8850000,
+      "amount": 70800000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 9,
+      "unit_price": 6300000,
+      "amount": 56700000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe 8 tấn",
+      "quantity": 11,
+      "unit_price": 3400000,
+      "amount": 37400000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe lạnh",
+      "quantity": 8,
+      "unit_price": 9400000,
+      "amount": 75200000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, xe 15 tấn",
+      "quantity": 12,
+      "unit_price": 1450000,
+      "amount": 17400000
+     }
+    ],
+    "subtotal": 284500000,
+    "tax": 22760000,
+    "total": 307260000
+   }
+  },
+  {
+   "id": "service-11",
+   "family": "service",
+   "condition": "blurred",
+   "image": "images/service-11.png",
+   "image_sha256": "d11c6279309d8868692fd236f86751be3000836d596e4cce7708880298e3dfa8",
+   "reference": {
+    "seller": "Vận tải Thành Công",
+    "invoice_no": "VT26-0011",
+    "invoice_date": "2026-09-16",
+    "lines": [
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 5,
+      "unit_price": 6600000,
+      "amount": 33000000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 2,
+      "unit_price": 6100000,
+      "amount": 12200000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 6,
+      "unit_price": 3400000,
+      "amount": 20400000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe lạnh",
+      "quantity": 8,
+      "unit_price": 6500000,
+      "amount": 52000000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe lạnh",
+      "quantity": 3,
+      "unit_price": 5350000,
+      "amount": 16050000
+     }
+    ],
+    "subtotal": 133650000,
+    "tax": 10692000,
+    "total": 144342000
+   }
+  },
+  {
+   "id": "service-12",
+   "family": "service",
+   "condition": "clean",
+   "image": "images/service-12.png",
+   "image_sha256": "ccf47e7e624d3630ec977ccc438171fe324c6f376d090fc683032bcc6e20ec4b",
+   "reference": {
+    "seller": "Logistics Nam Việt",
+    "invoice_no": "VT26-0012",
+    "invoice_date": "2026-11-12",
+    "lines": [
+     {
+      "description": "TP.HCM - Cần Thơ, xe 15 tấn",
+      "quantity": 9,
+      "unit_price": 4700000,
+      "amount": 42300000
+     },
+     {
+      "description": "TP.HCM - Cần Thơ, xe lạnh",
+      "quantity": 4,
+      "unit_price": 1250000,
+      "amount": 5000000
+     },
+     {
+      "description": "Long An - Tây Ninh, xe 15 tấn",
+      "quantity": 11,
+      "unit_price": 5400000,
+      "amount": 59400000
+     },
+     {
+      "description": "Bình Dương - Vũng Tàu, container 40ft",
+      "quantity": 1,
+      "unit_price": 5700000,
+      "amount": 5700000
+     },
+     {
+      "description": "TP.HCM - Phan Thiết, xe 15 tấn",
+      "quantity": 9,
+      "unit_price": 8500000,
+      "amount": 76500000
+     },
+     {
+      "description": "Đồng Nai - Đà Lạt, xe 15 tấn",
+      "quantity": 2,
+      "unit_price": 9100000,
+      "amount": 18200000
+     }
+    ],
+    "subtotal": 207100000,
+    "tax": 16568000,
+    "total": 223668000
+   }
+  }
+ ]
+}

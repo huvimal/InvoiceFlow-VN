@@ -85,13 +85,13 @@ class ReviewQueue:
             doc.origin = origin
         return invoice
 
-    def set_extraction(self, did, invoice, model):
+    def set_extraction(self, did, invoice, model, origin="groq", version=EXTRACTION_VERSION):
         doc = self.documents[did]
         value = invoice.model_dump(mode="json")
-        doc.extractions.append({"received_at": now(), "model": model, "extraction_version": EXTRACTION_VERSION,
+        doc.extractions.append({"received_at": now(), "model": model, "extraction_version": version,
                                 "invoice": value, "prediction_sha256": fingerprint(value)})
         doc.last_error = None
-        self.save_draft(did, value, "groq")
+        self.save_draft(did, value, origin)
 
     def record_failure(self, did, message):
         doc = self.documents[did]

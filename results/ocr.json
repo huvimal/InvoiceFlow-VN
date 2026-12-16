@@ -1,0 +1,6407 @@
+{
+ "engine": "Tesseract 5.3.4",
+ "rules": "tesseract-layout-v2",
+ "sets": {
+  "dev": {
+   "invoices": 12,
+   "failed": 0,
+   "field_accuracy": 0.9791666666666666,
+   "exact": 9,
+   "numbers_right": 11,
+   "wrong_numbers": 1,
+   "wrong_numbers_flagged": 1,
+   "silent_errors": 0,
+   "correct_single_suggestion": 1
+  },
+  "statement": {
+   "invoices": 12,
+   "failed": 0,
+   "field_accuracy": 0.9964285714285714,
+   "exact": 11,
+   "numbers_right": 12,
+   "wrong_numbers": 0,
+   "wrong_numbers_flagged": 0,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "test": {
+   "invoices": 8,
+   "failed": 0,
+   "field_accuracy": 0.9375,
+   "exact": 3,
+   "numbers_right": 6,
+   "wrong_numbers": 2,
+   "wrong_numbers_flagged": 2,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "service": {
+   "invoices": 12,
+   "failed": 0,
+   "field_accuracy": 0.9466666666666667,
+   "exact": 9,
+   "numbers_right": 12,
+   "wrong_numbers": 0,
+   "wrong_numbers_flagged": 0,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  }
+ },
+ "damage": {
+  "original": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.9439252336448598,
+   "exact": 12,
+   "numbers_right": 18,
+   "wrong_numbers": 2,
+   "wrong_numbers_flagged": 2,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "shadow": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.9299065420560748,
+   "exact": 8,
+   "numbers_right": 17,
+   "wrong_numbers": 3,
+   "wrong_numbers_flagged": 3,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "JPEG quality 20": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.927570093457944,
+   "exact": 8,
+   "numbers_right": 15,
+   "wrong_numbers": 5,
+   "wrong_numbers_flagged": 5,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "rotated 4°": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.9322429906542056,
+   "exact": 7,
+   "numbers_right": 12,
+   "wrong_numbers": 8,
+   "wrong_numbers_flagged": 8,
+   "silent_errors": 0,
+   "correct_single_suggestion": 1
+  },
+  "blur radius 2.5": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.08644859813084112,
+   "exact": 0,
+   "numbers_right": 0,
+   "wrong_numbers": 20,
+   "wrong_numbers_flagged": 20,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "700 px wide": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.8504672897196262,
+   "exact": 3,
+   "numbers_right": 18,
+   "wrong_numbers": 2,
+   "wrong_numbers_flagged": 2,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "500 px wide": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.7757009345794392,
+   "exact": 1,
+   "numbers_right": 9,
+   "wrong_numbers": 11,
+   "wrong_numbers_flagged": 11,
+   "silent_errors": 0,
+   "correct_single_suggestion": 0
+  },
+  "phone photo (shadow, 2° tilt, 900 px, JPEG 50)": {
+   "invoices": 20,
+   "failed": 0,
+   "field_accuracy": 0.8130841121495327,
+   "exact": 2,
+   "numbers_right": 9,
+   "wrong_numbers": 11,
+   "wrong_numbers_flagged": 11,
+   "silent_errors": 0,
+   "correct_single_suggestion": 4
+  }
+ },
+ "rows": [
+  {
+   "id": "INV-001",
+   "set": "dev",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-002",
+   "set": "dev",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-003",
+   "set": "dev",
+   "damage": "original",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-004",
+   "set": "dev",
+   "damage": "original",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-005",
+   "set": "dev",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-006",
+   "set": "dev",
+   "damage": "original",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "lines[0].quantity",
+     "expected": 1,
+     "actual": 4
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-007",
+   "set": "dev",
+   "damage": "original",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-008",
+   "set": "dev",
+   "damage": "original",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-009",
+   "set": "dev",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-010",
+   "set": "dev",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-011",
+   "set": "dev",
+   "damage": "original",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-012",
+   "set": "dev",
+   "damage": "original",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "original",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "subtotal",
+     "expected": 725000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "original",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "original",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "original",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "original",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-18",
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": 9
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "original",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "original",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-01",
+   "set": "statement",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-02",
+   "set": "statement",
+   "damage": "original",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-03",
+   "set": "statement",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-04",
+   "set": "statement",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-05",
+   "set": "statement",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-06",
+   "set": "statement",
+   "damage": "original",
+   "matched": 29,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "TP.HCM - Cần Thợ, xe 8 tấn"
+    }
+   ]
+  },
+  {
+   "id": "statement-07",
+   "set": "statement",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-08",
+   "set": "statement",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-09",
+   "set": "statement",
+   "damage": "original",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-10",
+   "set": "statement",
+   "damage": "original",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-11",
+   "set": "statement",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "statement-12",
+   "set": "statement",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "original",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "original",
+   "matched": 18,
+   "fields": 18,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "original",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "original",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "original",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "original",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "original",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "original",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "original",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "1 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "original",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "subtotal",
+     "expected": 725000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 2,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-18",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "shadow",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 25,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].quantity",
+     "expected": 7,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "1 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "trà"
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 29,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "trà"
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "1 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1) Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "shadow",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "subtotal",
+     "expected": 585000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 17,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 10,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Chuột không dây",
+     "actual": "Chuột không dây 4"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay 4"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 4,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Cửa hàng Sao Việt",
+     "actual": "Của hàng Sao Việt"
+    },
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": 9
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "JPEG quality 20",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 25,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].quantity",
+     "expected": 7,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "1 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đống Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đống Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đống Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "JPEG quality 20",
+   "matched": 29,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].quantity",
+     "expected": 11,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 17,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 9,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 17,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": 9
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "rotated 4°",
+   "matched": 8,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đèn bàn",
+     "actual": "Đèn bàn ⁄2"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 22,
+   "fields": 22,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 25,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].quantity",
+     "expected": 7,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "vị Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "vì Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 26,
+   "fields": 26,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "yÀ TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 1,
+     "actual": 3
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 29,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].quantity",
+     "expected": 11,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "v§ TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "s Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "rotated 4°",
+   "matched": 30,
+   "fields": 30,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 1,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Hưn Ofice"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-013",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-13",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 585000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 58500,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 480000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bàn phím cơ",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 105000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 2,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Hưn OftRce"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-014",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 725000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 72500,
+     "actual": 90
+    },
+    {
+     "field": "total",
+     "expected": 797500,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Giá đỡ laptop",
+     "actual": "(Ca 4Ð"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "tay"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 105000,
+     "actual": 105006
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đèn bàn",
+     "actual": "On bắc"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 480000,
+     "actual": 0
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 1,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Hưn OfRce"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-015",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-15",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 445000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 445000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 75000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 300000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đèn bàn",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 70000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Giá đỡ laptop",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 15000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 60000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 15000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 15000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 2,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Hưn Ofioe"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-016",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-16",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 250000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Tai nghe",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 125000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 250000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 2,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-017",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 1920000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 192000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 2112000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Chuột không dây",
+     "actual": "... 4"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 240000,
+     "actual": 2400
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 960000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 960000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 2,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-18",
+     "actual": "2026-10-19"
+    },
+    {
+     "field": "subtotal",
+     "expected": 540000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": 9
+    },
+    {
+     "field": "total",
+     "expected": 540000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Giá đỡ laptop",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 75000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 225000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bàn phím cơ",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 75000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 75000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 1,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-019",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-19",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 1345000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 134500,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 1479500,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Cáp sạc",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 720000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Chuột không dây",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 480000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 75000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 75000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bàn phím cơ",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 70000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "blur radius 2.5",
+   "matched": 1,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "BENCH-020",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-20",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 480000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 48000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 528000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Đèn bàn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 240000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 480000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 2,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0001",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-12-06",
+     "actual": "2026-12-04"
+    },
+    {
+     "field": "subtotal",
+     "expected": 81000000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 6480000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 87480000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "? TP - Phan Thiết, xe"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 8850000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 35400000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 6,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 7600000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 45600000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 0,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Thành Công",
+     "actual": "Bên bán. Vận tái Thành Công"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0002",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-03",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 103250000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 8260000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 111510000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 9050000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 9050000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 5,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 2450000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 12250000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 7450000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 81950000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 4,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0003",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 143750000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 11500000,
+     "actual": 11
+    },
+    {
+     "field": "total",
+     "expected": 155250000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "` Dương Vừng Tàu contamer 4O%"
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 7050000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 35250000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đóng Nà - Đã (ạt, xe"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 5900000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 5900000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 6,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 6000000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 36000000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 12,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 5550000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 66600000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 6,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Phương Đông",
+     "actual": "Bên bán Vận tái Phương"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0004",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 304850000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 24388000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 329238000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "Ì - Lưng An. Tây NHh xe"
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 82500000,
+     "actual": 82000
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "? TP 9CM - Phác Thiết, xe"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 7650000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 53550000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1 Đóng Nai - Đã (ạt, xe (e9"
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 7900000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 55300000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "4 Phan Thiết xe"
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 10,
+     "actual": 16
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 4050000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 40500000,
+     "actual": 73009
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "% -— #nh Dương- Vững Tàu se 8 tấn"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 7300000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 73000000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 0,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Thành Công",
+     "actual": "Bên bán. Vận tái Thành Công"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0005",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-11-06",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 209150000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 16732000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 225882000,
+     "actual": 882
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 7350000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 22050000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 7000000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 77000000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 6300000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 56700000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 6700000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 46900000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 5,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 1300000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 6500000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 0,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Phương Đông",
+     "actual": "Bên bán Vận tài Phương Đông"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0006",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-11-23",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 146100000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 11688000,
+     "actual": 11688
+    },
+    {
+     "field": "total",
+     "expected": 157788000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1 Đóng - Đà (ạt, xe"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 6,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 3750000,
+     "actual": 1379000
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 22500000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "? Lỡng An - Tây xe lạ##x"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 7700000,
+     "actual": 7700
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 61600000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "4 Lương An - Tây đỌ%"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 1600000,
+     "actual": 0
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 14400000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "Ý% Lương An - Tây xe lạnh"
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 2450000,
+     "actual": 3590000
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 19600000,
+     "actual": 280090000
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 3500000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 28000000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 5,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "Công ty Vận tài Hải Long"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0007",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 208450000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 225126000,
+     "actual": 225126
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "? Dương - Vững Tàu, xe lạøh"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 12,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 6450000,
+     "actual": 6000
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "› TP HCM - Cần Thợ, xe"
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 2350000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 2350000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "4 TP CM - Cần Thợ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 8150000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 81500000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 5900000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 47200000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 0,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Thành Công",
+     "actual": "Bên bán. Vận tái Thành Công"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0008",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-09-20",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 220100000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 17608000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 237708000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 5,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 9300000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 46500000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 5200000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 5200000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 12,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 2900000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 34800000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 8700000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 69600000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 6500000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 13000000,
+     "actual": null
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[5].quantity",
+     "expected": 10,
+     "actual": null
+    },
+    {
+     "field": "lines[5].unit_price",
+     "expected": 5100000,
+     "actual": null
+    },
+    {
+     "field": "lines[5].amount",
+     "expected": 51000000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 1,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "Bên bán Công ty Vận tài HAI Long"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0009",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-11-15",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 277450000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 22196000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 299646000,
+     "actual": 646
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP CM - Cần Thợ, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 6000000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 24000000,
+     "actual": 24000
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "? TP CM - Cân Thợ, cortaser 40%"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 2100000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 14700000,
+     "actual": 14790000
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 5700000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 62700000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 7250000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 65250000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 5350000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 42800000,
+     "actual": null
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[5].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[5].unit_price",
+     "expected": 8500000,
+     "actual": null
+    },
+    {
+     "field": "lines[5].amount",
+     "expected": 68000000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 3,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "Bên bán Công ty Vận tái Hải Long"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0010",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-09-21",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 284500000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 22760000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 307260000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, container 40ft",
+     "actual": "1 - Phan Thiết, 40%"
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 6750000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 27000000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "5% Bình Dương - Vững Tàu, se lạnh"
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 9400000,
+     "actual": null
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "§ -——- Vững Tàu se 15 tấn"
+    },
+    {
+     "field": "lines[5].quantity",
+     "expected": 12,
+     "actual": null
+    },
+    {
+     "field": "lines[5].unit_price",
+     "expected": 1450000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 3400000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 37400000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 8850000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 70800000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 6300000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 56700000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 0,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Thành Công",
+     "actual": "Bên bán. Vận tái Thành Công"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0011",
+     "actual": null
+    },
+    {
+     "field": "invoice_date",
+     "expected": "2026-09-16",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 133650000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 10692000,
+     "actual": null
+    },
+    {
+     "field": "total",
+     "expected": 144342000,
+     "actual": 144342
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 5,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 6600000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 33000000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 6100000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 12200000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 6,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 3400000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 20400000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 8,
+     "actual": null
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 6500000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 52000000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 5350000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 16050000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "blur radius 2.5",
+   "matched": 4,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Logistics Nam Việt",
+     "actual": "Logtstícs Nam Việt"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0012",
+     "actual": null
+    },
+    {
+     "field": "subtotal",
+     "expected": 207100000,
+     "actual": null
+    },
+    {
+     "field": "tax",
+     "expected": 16568000,
+     "actual": 0
+    },
+    {
+     "field": "total",
+     "expected": 223668000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP ĐCM - Cân Thợ, xe 15 tấn"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 4700000,
+     "actual": 4700
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 42300000,
+     "actual": 42000
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "? TP CM - Cân Thợ, xe"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 1250000,
+     "actual": 129000
+    },
+    {
+     "field": "lines[1].amount",
+     "expected": 5000000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Dương - Vững Tàu contaeer"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 5700000,
+     "actual": null
+    },
+    {
+     "field": "lines[3].amount",
+     "expected": 5700000,
+     "actual": 700
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "“ Đóng Nai - Đã Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[5].unit_price",
+     "expected": 9100000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[4].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[4].unit_price",
+     "expected": 8500000,
+     "actual": null
+    },
+    {
+     "field": "lines[4].amount",
+     "expected": 76500000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Long An - Tây Ninh, xe 15 tấn",
+     "actual": null
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 5400000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 59400000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Giá đỡ laptop",
+     "actual": "Giả đỡ laptop"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 17,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": "Đút mực"
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 20,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "700 px wide",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 12,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "1 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 17,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "1 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cần Thơ, container 40ft"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 12,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "3 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đồng Nai - Đà Lạt, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 22,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "F2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "\" TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 8 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "2 Long An - Tây Ninh, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "3 Đồng Nai - Đà Lạt, container 40ft"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "4 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "5 Long An - Tây Ninh, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 18,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "2 Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "3 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cần Thơ, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "3 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "4 Đồng Nai - Đà Lạt, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "5 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "6 TP.HCM - Phan Thiết, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, container 40ft",
+     "actual": "1 TP.HCM - Phan Thiết, container 40ft"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "2 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "3 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "5 Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "6 Bình Dương - Vũng Tàu, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "rÍ TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "700 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "2 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Long An - Tây Ninh, xe 15 tấn",
+     "actual": "3 Long An - Tây Ninh, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "5 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "6 Đồng Nài - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 11,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "tax",
+     "expected": 58500,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": "Đút mực"
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 480000,
+     "actual": 490000
+    }
+   ]
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 7,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Hưni Office"
+    },
+    {
+     "field": "tax",
+     "expected": 72500,
+     "actual": 12500
+    },
+    {
+     "field": "total",
+     "expected": 797500,
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 4,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 35000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 3,
+     "actual": null
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 35000,
+     "actual": 335000
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đèn bàn",
+     "actual": "Đèn bản"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[2].unit_price",
+     "expected": 240000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 19,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": "Đút mực"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đèn bàn",
+     "actual": "Đèn bản"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 9,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Tai nghe",
+     "actual": "Tại nghe"
+    }
+   ]
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 15,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": null
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Bút mực",
+     "actual": "Đút mực"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bàn phím cơ",
+     "actual": "Bản phím cơ"
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 21,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Sở tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "500 px wide",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 10,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "total",
+     "expected": 87480000,
+     "actual": 97480000
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "ì TP.HCM - Phan Thiết, xe 9 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 4,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 14,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cấn Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đóng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 11,
+     "actual": 1
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 18,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "1 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cắn Thơ, container 40f"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "3 Bình Dương - Vũng Tàu, contalner 40ft"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 5,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 17,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0004",
+     "actual": "VT26.0004"
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "ì Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 82500000,
+     "actual": 92500000
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đóng Nài - Đà Lật, xe lạnh"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "4 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "S Bình Dương - Vũng Tàu, xe 8 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 20,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40£"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đóng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "1 Bình Dương - Vũng Tàu, 40ft"
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 7,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cắn Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 19,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "tax",
+     "expected": 11688000,
+     "actual": 11698000
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "2 Long An - Tây Ninh, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "3 Đồng Nai - Đà Lạt, contalner 40ft"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 9,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "$ Long An - Tây Ninh, container 40f"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "5 Long An - Tây Ninh, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 14,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "Bên bán; Công ty Vận tải Hải Long"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0007",
+     "actual": "VT26.0007"
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cấn Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "2 Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "3 TP.HCM - Cấn Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[2].quantity",
+     "expected": 1,
+     "actual": null
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 8150000,
+     "actual": 9150000
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đồng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "s Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tàu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 25,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cấn Thơ, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "3 TP.HCM - Cấn Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "5 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "6 TP.HCM - Phan Thiết, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 20,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Công ty Vận tải Hải Long",
+     "actual": "Bên bán; Công ty Vận tải Hải Long"
+    },
+    {
+     "field": "invoice_no",
+     "expected": "VT26-0010",
+     "actual": "VT26.0010"
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, container 40ft",
+     "actual": "1 TP.HCM - Phan Thiết, container 40ft"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "2 Bình Dương - Vùng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 8850000,
+     "actual": 9850000
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "3 TP.HCM - Cấn Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 9 tấn"
+    },
+    {
+     "field": "lines[3].quantity",
+     "expected": 11,
+     "actual": null
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "kì Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "6 Bình Dương - Vũng Tàu, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 22,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "1 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đồng Nài - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "500 px wide",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "2 TP.HCM - Cấn Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Long An - Tây Ninh, xe 15 tấn",
+     "actual": "3 Long An - Tây Ninh, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "Bình Dương - Vũng Tâu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "5 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "6 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "INV-013",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 14,
+   "fields": 14,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "INV-014",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 16,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Giá đỡ laptop",
+     "actual": "Giả đỡ laptop"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-015",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 18,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "invoice_date",
+     "expected": "2026-10-15",
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đèn bàn",
+     "actual": "Đèn bản"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 15000,
+     "actual": 18000
+    }
+   ]
+  },
+  {
+   "id": "INV-016",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 5,
+   "fields": 10,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Huni Office",
+     "actual": "Huni Offloe"
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Tai nghe",
+     "actual": null
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 2,
+     "actual": null
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 125000,
+     "actual": null
+    },
+    {
+     "field": "lines[0].amount",
+     "expected": 250000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-017",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 13,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[1].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    }
+   ]
+  },
+  {
+   "id": "INV-018",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 17,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": true,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "tax",
+     "expected": 0,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "INV-019",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 20,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "lines[2].description",
+     "expected": "Sổ tay",
+     "actual": "Số tay"
+    },
+    {
+     "field": "lines[2].amount",
+     "expected": 75000,
+     "actual": 78000
+    }
+   ]
+  },
+  {
+   "id": "INV-020",
+   "set": "test",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 10,
+   "fields": 10,
+   "exact": true,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": []
+  },
+  {
+   "id": "service-01",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 11,
+   "fields": 14,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 6,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-02",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 14,
+   "fields": 18,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 9050000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "2 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "3 Đống Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-03",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 18,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "1 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cần Thơ, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "3 Bình Dương - Vũng Tàu, container 40ft"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đồng Nai - Đà Lạt, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-04",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 20,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Long An - Tây Ninh, xe 8 tấn",
+     "actual": "3 Long An - Tây Ninh, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].quantity",
+     "expected": 10,
+     "actual": 109
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Phan Thiết, xe 8 tấn",
+     "actual": "4 TP.HCM - Phan Thiết, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "=) Bình Dương - Vũng Tâu, xe 8 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-05",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 20,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "1 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[0].unit_price",
+     "expected": 7350000,
+     "actual": null
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "2 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tâu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "5 TP.HCM - Cấn Thơ, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-06",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 19,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": true,
+   "differences": [
+    {
+     "field": "seller",
+     "expected": "Vận tải Phương Đông",
+     "actual": "Vận tâi Phương Đông"
+    },
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "1 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "2 Long An - Tây Nình, xe lạnh"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 7700000,
+     "actual": 7709000
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "3 Đồng Nai - Đà Lạt, container 40ft"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Long An - Tây Ninh, container 40ft",
+     "actual": "4 Long An - Tây Ninh, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Long An - Tây Ninh, xe lạnh",
+     "actual": "5 Long An - Tây Ninh, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-07",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 17,
+   "fields": 22,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "2 Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "3 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].unit_price",
+     "expected": 8150000,
+     "actual": null
+    }
+   ]
+  },
+  {
+   "id": "service-08",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "1 Đống Nai - Đà Lạt, xe 15 tắn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "2 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "3 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tâu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "5 Bình Dương - Vũng Tâu, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "6 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-09",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, container 40ft",
+     "actual": "2 TP.HCM - Cần Thơ, container 40ft"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "3 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, container 40ft",
+     "actual": "4 Đồng Nai - Đà Lạt, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "5 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "6 TP.HCM - Phan Thiết, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-10",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 24,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, container 40ft",
+     "actual": "1 TP.HCM - Phan Thiết, container 40ft"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 8 tấn",
+     "actual": "2 Bình Dương - Vũng Tàu, xe 8 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "3 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "TP.HCM - Cần Thơ, xe 8 tấn",
+     "actual": "4 TP.HCM - Cần Thơ, xe 8 tấn"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "Bình Dương - Vũng Tàu, xe lạnh",
+     "actual": "5 Bình Dương - Vũng Tàu, xe lạnh"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Bình Dương - Vũng Tàu, xe 15 tấn",
+     "actual": "6 Bình Dương - Vũng Tâu, xe 15 tấn"
+    }
+   ]
+  },
+  {
+   "id": "service-11",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 21,
+   "fields": 26,
+   "exact": false,
+   "numbers_wrong": false,
+   "flagged": false,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "1 TP.HCM - Phan Thiết, xe lạnh"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "2 Đóng Nai - Đà Lạt, xe 15 tấn"
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "3 Đống Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Đồng Nai - Đà Lạt, xe lạnh",
+     "actual": "4 Đồng Nai - Đà Lạt, xe lạnh"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe lạnh",
+     "actual": "5 TP.HCM - Phan Thiết, xe lạnh"
+    }
+   ]
+  },
+  {
+   "id": "service-12",
+   "set": "service",
+   "damage": "phone photo (shadow, 2° tilt, 900 px, JPEG 50)",
+   "matched": 23,
+   "fields": 30,
+   "exact": false,
+   "numbers_wrong": true,
+   "flagged": true,
+   "reference_flagged": false,
+   "suggestion_correct": false,
+   "differences": [
+    {
+     "field": "lines[0].description",
+     "expected": "TP.HCM - Cần Thơ, xe 15 tấn",
+     "actual": "1 TP.HCM - Cần Thơ, xe 15 tấn"
+    },
+    {
+     "field": "lines[1].description",
+     "expected": "TP.HCM - Cần Thơ, xe lạnh",
+     "actual": "2 TP.HCM - Cần Thơ, xe lạnh"
+    },
+    {
+     "field": "lines[1].unit_price",
+     "expected": 1250000,
+     "actual": null
+    },
+    {
+     "field": "lines[2].description",
+     "expected": "Long An - Tây Ninh, xe 15 tấn",
+     "actual": "3 Long An - Tây Ninh, xe 15 tấn"
+    },
+    {
+     "field": "lines[3].description",
+     "expected": "Bình Dương - Vũng Tàu, container 40ft",
+     "actual": "4 Bình Dương - Vũng Tâu, container 40ft"
+    },
+    {
+     "field": "lines[4].description",
+     "expected": "TP.HCM - Phan Thiết, xe 15 tấn",
+     "actual": "5 TP.HCM - Phan Thiết, xe 15 tấn"
+    },
+    {
+     "field": "lines[5].description",
+     "expected": "Đồng Nai - Đà Lạt, xe 15 tấn",
+     "actual": "6 Đồng Nai - Đà Lạt, xe 15 tấn"
+    }
+   ]
+  }
+ ]
+}
